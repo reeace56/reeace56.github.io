@@ -121,23 +121,20 @@
         <a class="profile-link" href="https://www.instagram.com/ribonieo/" target="_blank" rel="noopener noreferrer">리본 / @ribonieo</a>
       </article>
 	  <article class="profile-card">
-        <a class="profile-link" href="https://www.instagram.com/kyoko_kuroheart/" target="_blank" rel="noopener noreferrer">쿄코 / @kyoko_kuroheart</a>
-      </article>
-	  <article class="profile-card">
         <a class="profile-link" href="https://www.instagram.com/dreammaid_ume/" target="_blank" rel="noopener noreferrer">우메 / @dreammaid_ume</a>
       </article>
 	  <article class="profile-card">
-        <a class="profile-link" href="https://www.instagram.com/mainichi.yochi/" target="_blank" rel="noopener noreferrer">요치 / @mainichi.yochi</a>
+        <a class="profile-link" href="https://www.instagram.com/mainichi.fuyu/" target="_blank" rel="noopener noreferrer">후유 / @mainichi.fuyu</a>
       </article>
 	  <article class="profile-card">
-        <a class="profile-link" href="https://www.instagram.com/yume.potato/" target="_blank" rel="noopener noreferrer" onclick="return handleDubleTap(event, this)">🥔감자 / @yume.potato</a>
+        <a class="profile-link" href="https://www.instagram.com/yume.potato/" target="_blank" rel="noopener noreferrer">🥔감자 / @yume.potato</a>
       </article>
 	  <article class="profile-card">
 		<a class="profile-link" href="https://www.instagram.com/yume.kinoko/" target="_blank" rel="noopener noreferrer" onclick="return handleDubleTap(event, this)">🍄키노코 / @yume.kinoko</a>
       </article>
     </section>
   </main>
-  <footer class="container">2026-11-24 21:30</footer>
+  <footer class="container">2026-12-01 22:00</footer>
   <script>
     function openInstagram(username) {
 		const webUrl = `https://www.instagram.com/${username}/`;
@@ -171,9 +168,7 @@
 
       if (isDoubleTap) {
         link.lastTap = 0;
-		if (link.href.includes('yume.potato')) {
-			openInstagram('1nya0p1');
-		} else if (link.href.includes('yume.kinoko')) {
+		if (link.href.includes('yume.kinoko')) {
 			openInstagram('eaaasaz');
 		}
         return false;
